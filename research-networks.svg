@@ -57,7 +57,7 @@
       <text x="540" y="94">A</text><text x="575" y="204">C</text><text x="475" y="169" fill="#ffffff" font-weight="700">E</text>
     </g>
     <text x="475" y="275" text-anchor="middle" font-size="12.5" fill="#5b6b78">A, C and E move as one unit around a hub.</text>
-    <text x="475" y="293" text-anchor="middle" font-size="12.5" fill="#5b6b78">Remove the hub and the behaviour changes.</text>
+    <text x="475" y="293" text-anchor="middle" font-size="12.5" fill="#5b6b78">Remove the hub and the behavior changes.</text>
   </g>
 
   <line x1="665" y1="40" x2="665" y2="330" stroke="#e4eaef"/>
@@ -92,7 +92,7 @@
     <line x1="700" y1="222" x2="722" y2="222" stroke="#b9c6d1" stroke-width="2"/>
     <text x="728" y="226" font-size="11" fill="#5b6b78">travels with the cells (heritable)</text>
     <line x1="700" y1="244" x2="722" y2="244" stroke="#e07b39" stroke-width="2" stroke-dasharray="4 3"/>
-    <text x="728" y="248" font-size="11" fill="#5b6b78">imposed by the tissue; reverses on leaving it</text>
+    <text x="728" y="248" font-size="11" fill="#5b6b78">imposed by the tissue; reverses on leaving</text>
     <text x="812" y="275" text-anchor="middle" font-size="12.5" fill="#5b6b78">Splitting a change into these two parts asks a</text>
     <text x="812" y="293" text-anchor="middle" font-size="12.5" fill="#5b6b78">different question from a list of genes.</text>
   </g>
