@@ -79,6 +79,8 @@
   .fig{margin:26px 0 6px}
   .fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
   .fig figcaption{margin-top:8px;font-size:13px;color:var(--muted)}
+  .fig .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  @media(max-width:640px){.fig .scroll img{min-width:720px}.fig .scroll::after{content:"";display:block;height:2px}}
   header{background:var(--navy);color:#fff;padding:60px 0 54px}
   .hrow{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
   .photo{width:112px;height:112px;border-radius:50%;object-fit:cover;border:3px solid #2c7fb8;flex:none}
@@ -150,7 +152,7 @@
     analyzing genes as networks to understand why a tumor behaves as it does, not only
     which genes change.</p>
     <figure class="fig">
-      <img src="research-networks.svg" alt="Three panels: genes measured one at a time give a list of changes; the same genes as a network show which changes move together around a hub; the same cells in culture and in tissue show connections that travel with the cells and connections the tissue imposes and that reverse when the cells leave it." width="960" height="400" loading="lazy">
+      <div class="scroll"><img src="research-networks.svg" alt="Three panels: genes measured one at a time give a list of changes; the same genes as a network show which changes move together around a hub; the same cells in culture and in tissue show connections that travel with the cells and connections the tissue imposes and that reverse when the cells leave it." width="960" height="400" loading="lazy"></div>
       <figcaption>Reading a tumor as a network. The panels are schematic: the gene labels and connections illustrate the idea and are not data from the study.</figcaption>
     </figure>
   </div>
@@ -163,7 +165,7 @@
     developed, from analyzing gene-expression data to measuring how cancer cells grow and
     survive under different conditions.</p>
     <figure class="fig">
-      <img src="projects-flows.svg" alt="Two independent analysis flows. XenoPanel: gene-panel counts from xenografts, clean and standardize, tumor versus host signal separated, genes, pathways and networks, tables and figures per sample. ColonyCounter: plate scans, find wells and measure colonies, plate map describes the layout, statistics that follow the layout, report with QC overlays." width="920" height="200" loading="lazy">
+      <div class="scroll"><img src="projects-flows.svg" alt="Two independent analysis flows. XenoPanel: gene-panel counts from xenografts, clean and standardize, tumor versus host signal separated, genes, pathways and networks, tables and figures per sample. ColonyCounter: plate scans, find wells and measure colonies, plate map describes the layout, statistics that follow the layout, report with QC overlays." width="920" height="200" loading="lazy"></div>
       <figcaption>Each tool runs on its own: XenoPanel on targeted gene-panel data, ColonyCounter on scanned plates.</figcaption>
     </figure>
     <div class="card">
@@ -189,7 +191,8 @@
       in place of slow and subjective manual counting. Documented, tested, and archived
       with a citable DOI.</p>
       <div class="btns">
-        <a class="btn" href="https://github.com/SpencerFrangou/ColonyCounter">Code</a>
+        <a class="btn" href="https://spencerfrangou.github.io/ColonyCounter/">Website</a>
+        <a class="btn alt" href="https://github.com/SpencerFrangou/ColonyCounter">Code</a>
         <a class="btn alt" href="https://doi.org/10.5281/zenodo.23780010">DOI</a>
         <a class="btn alt" href="https://bio.tools/colonycounter">bio.tools</a>
       </div>
