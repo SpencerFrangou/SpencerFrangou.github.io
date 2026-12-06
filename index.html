@@ -110,7 +110,16 @@
   .cite{background:var(--soft);border-left:3px solid var(--blue);border-radius:4px;padding:14px 18px;font-size:15px;color:var(--ink)}
   ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:9px}
   ul.tags li{background:#eef3f7;border:1px solid var(--line);border-radius:20px;padding:5px 13px;font-size:14px;color:var(--ink)}
-  footer{padding:28px 0 46px;color:var(--muted);font-size:14px}
+  footer{margin-top:10px;background:var(--navy);color:#c9dcea;padding:40px 0 44px;font-size:15px;line-height:1.6}
+  footer .frow{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+  footer .who{color:#fff;font-weight:700;font-size:17px;margin:0 0 4px}
+  footer .aff{margin:0;max-width:520px}
+  footer .frow > div{flex:1 1 420px;min-width:0}
+  footer .flinks{display:flex;gap:10px;flex-wrap:wrap;margin:0;flex:none;padding-top:4px}
+  footer .flinks a{color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:7px;padding:7px 13px;font-size:14px;font-weight:600;background:rgba(255,255,255,.06)}
+  footer .flinks a:hover{background:rgba(255,255,255,.14);text-decoration:none}
+  footer .fine{margin:22px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);color:#a9c3d6;font-size:13.5px}
+  footer .fine a{color:#dce8f1}
 </style>
 </head>
 <body>
@@ -125,6 +134,7 @@
         <a href="https://orcid.org/0009-0008-1125-4053">ORCID</a>
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="mailto:frangou2008@icloud.com">Email</a>
       </div>
     </div>
   </div>
@@ -211,7 +221,7 @@
   <div class="wrap">
     <h2>Skills</h2>
     <ul class="tags">
-      <li>R</li><li>Python</li><li>Statistical analysis</li><li>Image analysis</li>
+      <li>Python</li><li>R</li><li>Statistical analysis</li><li>Image analysis</li>
       <li>Network analysis</li><li>Data standardization</li><li>Reproducible research</li>
       <li>Bioinformatics</li><li>Version control (Git)</li>
     </ul>
@@ -220,9 +230,19 @@
 
 <footer>
   <div class="wrap">
-    Zhang Lab, Department of Cell and Cancer Biology, University of Toledo ·
-    <a href="https://github.com/SpencerFrangou">github.com/SpencerFrangou</a> ·
-    <a href="https://orcid.org/0009-0008-1125-4053">ORCID 0009-0008-1125-4053</a>
+    <div class="frow">
+      <div>
+        <p class="who">Spencer W. Frangou</p>
+        <p class="aff">Zhang Lab, Department of Cell and Cancer Biology, College of Medicine and Life Sciences, The University of Toledo, Toledo, Ohio.</p>
+      </div>
+      <p class="flinks">
+        <a href="mailto:frangou2008@icloud.com">Email</a>
+        <a href="https://github.com/SpencerFrangou">GitHub</a>
+        <a href="https://orcid.org/0009-0008-1125-4053">ORCID</a>
+        <a href="https://zenodo.org/communities/frangou-research-software">Zenodo</a>
+      </p>
+    </div>
+    <p class="fine">ORCID <a href="https://orcid.org/0009-0008-1125-4053">0009-0008-1125-4053</a> · Software archived with DOIs on Zenodo and in the Software Heritage archive · Questions about the tools are welcome by email or as GitHub issues.</p>
   </div>
 </footer>
 </body>
