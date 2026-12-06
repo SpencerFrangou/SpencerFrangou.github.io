@@ -75,10 +75,11 @@
     color:var(--ink);background:var(--paper);line-height:1.65;font-size:16.5px}
   a{color:var(--blue);text-decoration:none}
   a:hover{text-decoration:underline}
-  .wrap{max-width:820px;margin:0 auto;padding:0 22px}
-  .fig{margin:30px auto 10px;width:min(1000px,calc(100vw - 44px));position:relative;left:50%;transform:translateX(-50%)}
+  .wrap{max-width:900px;margin:0 auto;padding:0 22px}
+  .fig{margin:30px 0 10px}
+  .fig.summary{margin-top:34px;padding-top:30px;border-top:1px solid var(--line)}
   .fig img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
-  .fig figcaption{margin:10px auto 0;max-width:820px;padding:0 2px;font-size:15px;line-height:1.5;color:var(--muted)}
+  .fig figcaption{margin:10px 0 0;padding:0 2px;font-size:15px;line-height:1.5;color:var(--muted)}
   .fig figcaption strong{color:var(--navy);font-weight:700}
   .fig .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
   @media(max-width:900px){.fig .scroll img{min-width:860px}.fig .scroll::after{content:"";display:block;height:2px}.fig .scroll{border-radius:12px}}
@@ -170,10 +171,6 @@
     <p style="color:var(--muted);margin:-4px 0 18px">Open-source research software I have
     developed, from analyzing gene-expression data to measuring how cancer cells grow and
     survive under different conditions.</p>
-    <figure class="fig">
-      <div class="scroll"><img src="projects-flows.svg" alt="Two independent analysis flows. XenoPanel: gene-panel counts from xenografts, clean and standardize, tumor versus host signal separated, genes, pathways and networks, tables and figures per sample. ColonyCounter: plate scans, find wells and measure colonies, plate map describes the layout, statistics that follow the layout, report with QC overlays." width="1000" height="236" loading="lazy"></div>
-      <figcaption><strong>Two independent tools.</strong> XenoPanel takes targeted gene-panel counts from xenografts to per-sample tables and figures; ColonyCounter takes scanned plates to a report with quality-control overlays. Gray boxes are inputs, dark boxes are processing steps, blue boxes are outputs.</figcaption>
-    </figure>
     <div class="card">
       <h3>XenoPanel</h3>
       <p class="meta">An open-source toolkit for analyzing targeted RNA sequencing data</p>
@@ -203,6 +200,10 @@
         <a class="btn alt" href="https://bio.tools/colonycounter">bio.tools</a>
       </div>
     </div>
+    <figure class="fig summary">
+      <div class="scroll"><img src="projects-flows.svg" alt="Two independent analysis flows. XenoPanel: gene-panel counts from xenografts, clean and standardize, tumor versus host signal separated, genes, pathways and networks, tables and figures per sample. ColonyCounter: plate scans, find wells and measure colonies, plate map describes the layout, statistics that follow the layout, report with QC overlays." width="1000" height="236" loading="lazy"></div>
+      <figcaption><strong>The two tools side by side.</strong> XenoPanel takes targeted gene-panel counts from xenografts to per-sample tables and figures; ColonyCounter takes scanned plates to a report with quality-control overlays. Gray boxes are inputs, dark boxes are processing steps, blue boxes are outputs.</figcaption>
+    </figure>
   </div>
 </section>
 
